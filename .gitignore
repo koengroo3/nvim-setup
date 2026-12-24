@@ -1,0 +1,8 @@
+# nvim-setup (koengroo3) local ignores
+lazy-lock.json
+.DS_Store
+tmp/
+*.bak
+*.swo
+.cache/
+.direnv/
